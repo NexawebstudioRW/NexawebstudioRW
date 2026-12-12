@@ -1,16 +1,35 @@
-## Hi there 👋
+# NexaWeb Studio
 
-<!--
-**NexawebstudioRW/NexawebstudioRW** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Ideas made visible.
 
-Here are some ideas to get you started:
+We build modern, responsive websites and digital solutions that help businesses establish a strong online presence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What We Do
+- Business Website Development
+- Responsive Web Design
+- Website Maintenance
+- Digital Solutions for Businesses
+
+### Technologies
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- MySQL
+
+### Featured Projects
+- **Personal Portfolio:** [View Portfolio](https://nexawebstudiorw.github.io/derrick_portfolio/)
+- **School Management Website:** An ongoing web development project.
+- **NexaWeb Studio:** Our business website is currently in development.
+
+### About Us
+NexaWeb Studio is a web development brand based in Rwanda, founded by Derrick Ishimwe. Our goal is to help businesses grow through practical and effective digital solutions.
+
+### Connect With Us
+- **Portfolio:** https://nexawebstudiorw.github.io/derrick_portfolio/
+- **Email:** ishimwederrick23@gmail.com
+- **Location:** Rwanda
+
+---
+
+*Building digital experiences that move businesses forward.*
